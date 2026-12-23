@@ -1,0 +1,10 @@
+{
+  "name": "SkillLoop",
+  "short_name": "SkillLoop",
+  "description": "Student skill exchange and peer learning platform.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAFAF7",
+  "theme_color": "#A6481F",
+  "icons": []
+}
