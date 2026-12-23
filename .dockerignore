@@ -1,0 +1,13 @@
+node_modules
+server/node_modules
+client/node_modules
+server/dist
+client/dist
+server/data/*.sqlite
+server/data/*.sqlite-wal
+server/data/*.sqlite-shm
+.git
+.env
+.env.local
+*.log
+*.tsbuildinfo

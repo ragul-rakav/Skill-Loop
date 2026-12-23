@@ -14,6 +14,7 @@ import { attachRealtimeServer } from './realtime.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const app = express();
+app.set('trust proxy', 1);
 
 // Ensure DB schema exists and seed sample data on first run
 getDb();
